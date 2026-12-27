@@ -6,8 +6,8 @@
 @font-face {
   font-display: block;
   font-family: "circle-flags-countries";
-  src: url("./fonts/circle-flags-countries.woff2?113a96fcd675c461d2125238736ec0f6") format("woff2"),
-url("./fonts/circle-flags-countries.woff?113a96fcd675c461d2125238736ec0f6") format("woff");
+  src: url("./fonts/circle-flags-countries.woff2?dac082c6a27c0b36cb39f872b0d2ce47") format("woff2"),
+url("./fonts/circle-flags-countries.woff?dac082c6a27c0b36cb39f872b0d2ce47") format("woff");
 }
 
 .circle-flag::before,

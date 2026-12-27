@@ -6,8 +6,8 @@
 @font-face {
   font-display: block;
   font-family: "circle-flags";
-  src: url("./fonts/circle-flags.woff2?9cfee70680436ed22b2150bc395e4598") format("woff2"),
-url("./fonts/circle-flags.woff?9cfee70680436ed22b2150bc395e4598") format("woff");
+  src: url("./fonts/circle-flags.woff2?cb59b3d1a9968d6559763f3fe0337647") format("woff2"),
+url("./fonts/circle-flags.woff?cb59b3d1a9968d6559763f3fe0337647") format("woff");
 }
 
 .circle-flag::before,
@@ -765,3 +765,51 @@ url("./fonts/circle-flags.woff?9cfee70680436ed22b2150bc395e4598") format("woff")
 .circle-flag-za::before { content: "\f3e3"; font-family: "circle-flags" !important; }
 .circle-flag-zm::before { content: "\f3e4"; font-family: "circle-flags" !important; }
 .circle-flag-zw::before { content: "\f3e5"; font-family: "circle-flags" !important; }
+.circle-flag-ar-b::before { content: "\f3e6"; font-family: "circle-flags" !important; }
+.circle-flag-be-vlg::before { content: "\f3e7"; font-family: "circle-flags" !important; }
+.circle-flag-be-wal::before { content: "\f3e8"; font-family: "circle-flags" !important; }
+.circle-flag-br-ba::before { content: "\f3e9"; font-family: "circle-flags" !important; }
+.circle-flag-br-mg::before { content: "\f3ea"; font-family: "circle-flags" !important; }
+.circle-flag-br-sp::before { content: "\f3eb"; font-family: "circle-flags" !important; }
+.circle-flag-ca-ab::before { content: "\f3ec"; font-family: "circle-flags" !important; }
+.circle-flag-ca-nl::before { content: "\f3ed"; font-family: "circle-flags" !important; }
+.circle-flag-ca-ns::before { content: "\f3ee"; font-family: "circle-flags" !important; }
+.circle-flag-ca-on::before { content: "\f3ef"; font-family: "circle-flags" !important; }
+.circle-flag-de-by::before { content: "\f3f0"; font-family: "circle-flags" !important; }
+.circle-flag-es-an::before { content: "\f3f1"; font-family: "circle-flags" !important; }
+.circle-flag-es-ex::before { content: "\f3f2"; font-family: "circle-flags" !important; }
+.circle-flag-es-md::before { content: "\f3f3"; font-family: "circle-flags" !important; }
+.circle-flag-es-ri::before { content: "\f3f4"; font-family: "circle-flags" !important; }
+.circle-flag-fr-nor::before { content: "\f3f5"; font-family: "circle-flags" !important; }
+.circle-flag-jp-01::before { content: "\f3f6"; font-family: "circle-flags" !important; }
+.circle-flag-jp-13::before { content: "\f3f7"; font-family: "circle-flags" !important; }
+.circle-flag-jp-27::before { content: "\f3f8"; font-family: "circle-flags" !important; }
+.circle-flag-jp-47::before { content: "\f3f9"; font-family: "circle-flags" !important; }
+.circle-flag-my-01::before { content: "\f3fa"; font-family: "circle-flags" !important; }
+.circle-flag-my-10::before { content: "\f3fb"; font-family: "circle-flags" !important; }
+.circle-flag-my-12::before { content: "\f3fc"; font-family: "circle-flags" !important; }
+.circle-flag-my-13::before { content: "\f3fd"; font-family: "circle-flags" !important; }
+.circle-flag-other-african_union::before { content: "\f3fe"; font-family: "circle-flags" !important; }
+.circle-flag-other-andean_community::before { content: "\f3ff"; font-family: "circle-flags" !important; }
+.circle-flag-other-arab_league::before { content: "\f400"; font-family: "circle-flags" !important; }
+.circle-flag-other-asean::before { content: "\f401"; font-family: "circle-flags" !important; }
+.circle-flag-other-caribbean_community::before { content: "\f402"; font-family: "circle-flags" !important; }
+.circle-flag-other-cefta::before { content: "\f403"; font-family: "circle-flags" !important; }
+.circle-flag-other-central_american_integration_system::before { content: "\f404"; font-family: "circle-flags" !important; }
+.circle-flag-other-collective_security_treaty_organization::before { content: "\f405"; font-family: "circle-flags" !important; }
+.circle-flag-other-commonwealth_of_independent_states::before { content: "\f406"; font-family: "circle-flags" !important; }
+.circle-flag-other-commonwealth_of_nations::before { content: "\f407"; font-family: "circle-flags" !important; }
+.circle-flag-other-efta::before { content: "\f408"; font-family: "circle-flags" !important; }
+.circle-flag-other-francophonie::before { content: "\f409"; font-family: "circle-flags" !important; }
+.circle-flag-other-gulf_cooperation_council::before { content: "\f40a"; font-family: "circle-flags" !important; }
+.circle-flag-other-mercosur::before { content: "\f40b"; font-family: "circle-flags" !important; }
+.circle-flag-other-nordic_council::before { content: "\f40c"; font-family: "circle-flags" !important; }
+.circle-flag-other-opec::before { content: "\f40d"; font-family: "circle-flags" !important; }
+.circle-flag-other-organization_of_turkic_states::before { content: "\f40e"; font-family: "circle-flags" !important; }
+.circle-flag-other-osce::before { content: "\f40f"; font-family: "circle-flags" !important; }
+.circle-flag-other-pacific_community::before { content: "\f410"; font-family: "circle-flags" !important; }
+.circle-flag-other-southern_african_development_community::before { content: "\f411"; font-family: "circle-flags" !important; }
+.circle-flag-other-unesco::before { content: "\f412"; font-family: "circle-flags" !important; }
+.circle-flag-pk-ba::before { content: "\f413"; font-family: "circle-flags" !important; }
+.circle-flag-pk-pb::before { content: "\f414"; font-family: "circle-flags" !important; }
+.circle-flag-ru-sa::before { content: "\f415"; font-family: "circle-flags" !important; }

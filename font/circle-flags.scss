@@ -6,7 +6,7 @@
 $circle-flags-font: "circle-flags" !default;
 $circle-flags-font-dir: "./fonts" !default;
 $circle-flags-font-file: "#{$circle-flags-font-dir}/#{$circle-flags-font}" !default;
-$circle-flags-font-hash: "9cfee70680436ed22b2150bc395e4598" !default;
+$circle-flags-font-hash: "cb59b3d1a9968d6559763f3fe0337647" !default;
 $circle-flags-font-src: url("#{$circle-flags-font-file}.woff2?#{$circle-flags-font-hash}") format("woff2"),
                            url("#{$circle-flags-font-file}.woff?#{$circle-flags-font-hash}") format("woff") !default;
 
@@ -772,6 +772,54 @@ $circle-flags-map: (
   "za": "\f3e3",
   "zm": "\f3e4",
   "zw": "\f3e5",
+  "ar-b": "\f3e6",
+  "be-vlg": "\f3e7",
+  "be-wal": "\f3e8",
+  "br-ba": "\f3e9",
+  "br-mg": "\f3ea",
+  "br-sp": "\f3eb",
+  "ca-ab": "\f3ec",
+  "ca-nl": "\f3ed",
+  "ca-ns": "\f3ee",
+  "ca-on": "\f3ef",
+  "de-by": "\f3f0",
+  "es-an": "\f3f1",
+  "es-ex": "\f3f2",
+  "es-md": "\f3f3",
+  "es-ri": "\f3f4",
+  "fr-nor": "\f3f5",
+  "jp-01": "\f3f6",
+  "jp-13": "\f3f7",
+  "jp-27": "\f3f8",
+  "jp-47": "\f3f9",
+  "my-01": "\f3fa",
+  "my-10": "\f3fb",
+  "my-12": "\f3fc",
+  "my-13": "\f3fd",
+  "other-african_union": "\f3fe",
+  "other-andean_community": "\f3ff",
+  "other-arab_league": "\f400",
+  "other-asean": "\f401",
+  "other-caribbean_community": "\f402",
+  "other-cefta": "\f403",
+  "other-central_american_integration_system": "\f404",
+  "other-collective_security_treaty_organization": "\f405",
+  "other-commonwealth_of_independent_states": "\f406",
+  "other-commonwealth_of_nations": "\f407",
+  "other-efta": "\f408",
+  "other-francophonie": "\f409",
+  "other-gulf_cooperation_council": "\f40a",
+  "other-mercosur": "\f40b",
+  "other-nordic_council": "\f40c",
+  "other-opec": "\f40d",
+  "other-organization_of_turkic_states": "\f40e",
+  "other-osce": "\f40f",
+  "other-pacific_community": "\f410",
+  "other-southern_african_development_community": "\f411",
+  "other-unesco": "\f412",
+  "pk-ba": "\f413",
+  "pk-pb": "\f414",
+  "ru-sa": "\f415",
 );
 
 @each $flag, $codepoint in $circle-flags-map {

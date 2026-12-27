@@ -79,11 +79,11 @@ If you don't need every flag, load a smaller stylesheet instead:
 
 | Stylesheet | Flags | WOFF2 | WOFF |
 | --- | --- | --- | --- |
-| `circle-flags.css` | All flags | 63 kB | 87 kB |
-| `circle-flags-countries.css` | Two-letter country codes | 31 kB | 40 kB |
+| `circle-flags.css` | All flags | 81 kB | 110 kB |
+| `circle-flags-countries.css` | Two-letter country codes | 31 kB | 41 kB |
 | `circle-flags-languages.css` | `language/` | 33 kB | 43 kB |
-| `circle-flags-subdivisions.css` | States, provinces and regions, such as `us-ca` | 24 kB | 30 kB |
-| `circle-flags-other.css` | Everything else | 12 kB | 14 kB |
+| `circle-flags-subdivisions.css` | States, provinces and regions, such as `us-ca` | 33 kB | 43 kB |
+| `circle-flags-other.css` | Everything else | 19 kB | 24 kB |
 
 Each one also has a minified version (`.min.css`) and a Sass version (`.scss`). Browsers use WOFF2, or WOFF if they don't support it.
 

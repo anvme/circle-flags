@@ -61,18 +61,27 @@ function svgToLayers(svg) {
 
   const layers = []
 
-  for (const [, tag, source] of svg.replace(MASK, '').matchAll(/<([a-z]\w*)([^>]*)>/gi)) {
+  const fills = ['#000'] // the fill that shapes inherit, for each open group
+
+  for (const [, closing, tag, source] of svg.replace(MASK, '').matchAll(/<(\/?)([a-z]\w*)([^>]*)>/gi)) {
     const attrs = Object.fromEntries([...source.matchAll(/([\w:-]+)="([^"]*)"/g)].map(match => match.slice(1)))
 
     if (tag === 'svg') continue
     if (tag === 'g') {
-      if (Object.keys(attrs).join() !== 'mask') throw new Error('unsupported attributes on <g>')
+      if (closing) {
+        fills.pop()
+        continue
+      }
+      if (Object.keys(attrs).some(name => name !== 'mask' && name !== 'fill')) throw new Error('unsupported attributes on <g>')
+      fills.push(attrs.fill ?? fills.at(-1))
       continue
     }
+    if (closing) continue
     for (const name of ['stroke', 'style', 'opacity', 'fill-opacity', 'fill-rule', 'clip-path', 'mask']) {
       if (name in attrs) throw new Error(`unsupported attribute "${name}"`)
     }
-    if (attrs.fill === 'none') continue
+    const fill = attrs.fill ?? fills.at(-1)
+    if (fill === 'none') continue
 
     let shape = createShape(tag, attrs)
     if (attrs.transform) {
@@ -87,7 +96,7 @@ function svgToLayers(svg) {
 
     shape.scale(1, -1, [0, 0])
     shape.translate([0, SIZE])
-    layers.push({ color: parseColor(attrs.fill ?? '#000'), path: shape.pathData })
+    layers.push({ color: parseColor(fill), path: shape.pathData })
   }
 
   if (layers.length === 0) throw new Error('no visible shapes')
