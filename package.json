@@ -6,7 +6,7 @@
     "font": "npm-run-all font-main font-groups font-min",
     "font-main": "fantasticon",
     "font-groups": "node build/build-groups.mjs",
-    "font-min": "cleancss -O1 --format breakWith=lf --with-rebase --batch --batch-suffix .min \"font/*.css\" \"!font/*.min.css\"",
+    "font-min": "cleancss -O1 --format breakWith=lf --batch --batch-suffix .min \"font/*.css\" \"!font/*.min.css\"",
     "font-custom": "node build/build-groups.mjs",
     "test": "node build/check-flags.mjs"
   },
