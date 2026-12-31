@@ -551,8 +551,27 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/en-za.svg" width="96"><p>English (South Africa) (<code>en-za</code>)</p></div>
   <div><img src="flags/language/eo.svg" width="96"><p>Esperanto (<code>eo</code>)</p></div>
   <div><img src="flags/language/es.svg" width="96"><p>Spanish (<code>es</code>)</p></div>
+  <div><img src="flags/language/es-ar.svg" width="96"><p>Aragon (<code>es-ar</code>)</p></div>
+  <div><img src="flags/language/es-bo.svg" width="96"><p>Spanish (Bolivia) (<code>es-bo</code>)</p></div>
+  <div><img src="flags/language/es-cl.svg" width="96"><p>Spanish (Chile) (<code>es-cl</code>)</p></div>
+  <div><img src="flags/language/es-co.svg" width="96"><p>Spanish (Colombia) (<code>es-co</code>)</p></div>
+  <div><img src="flags/language/es-cr.svg" width="96"><p>Spanish (Costa Rica) (<code>es-cr</code>)</p></div>
+  <div><img src="flags/language/es-cu.svg" width="96"><p>Spanish (Cuba) (<code>es-cu</code>)</p></div>
+  <div><img src="flags/language/es-do.svg" width="96"><p>Spanish (Dominican Republic) (<code>es-do</code>)</p></div>
+  <div><img src="flags/language/es-ec.svg" width="96"><p>Spanish (Ecuador) (<code>es-ec</code>)</p></div>
+  <div><img src="flags/language/es-gq.svg" width="96"><p>Spanish (Equatorial Guinea) (<code>es-gq</code>)</p></div>
+  <div><img src="flags/language/es-gt.svg" width="96"><p>Spanish (Guatemala) (<code>es-gt</code>)</p></div>
+  <div><img src="flags/language/es-hn.svg" width="96"><p>Spanish (Honduras) (<code>es-hn</code>)</p></div>
   <div><img src="flags/language/es-mx.svg" width="96"><p>Spanish (Mexico) (<code>es-mx</code>)</p></div>
+  <div><img src="flags/language/es-ni.svg" width="96"><p>Spanish (Nicaragua) (<code>es-ni</code>)</p></div>
+  <div><img src="flags/language/es-pa.svg" width="96"><p>Spanish (Panama) (<code>es-pa</code>)</p></div>
+  <div><img src="flags/language/es-pe.svg" width="96"><p>Spanish (Peru) (<code>es-pe</code>)</p></div>
+  <div><img src="flags/language/es-pr.svg" width="96"><p>Spanish (Puerto Rico) (<code>es-pr</code>)</p></div>
+  <div><img src="flags/language/es-py.svg" width="96"><p>Spanish (Paraguay) (<code>es-py</code>)</p></div>
+  <div><img src="flags/language/es-sv.svg" width="96"><p>Spanish (El Salvador) (<code>es-sv</code>)</p></div>
   <div><img src="flags/language/es-us.svg" width="96"><p>Spanish (United States) (<code>es-us</code>)</p></div>
+  <div><img src="flags/language/es-uy.svg" width="96"><p>Spanish (Uruguay) (<code>es-uy</code>)</p></div>
+  <div><img src="flags/language/es-ve.svg" width="96"><p>Spanish (Venezuela) (<code>es-ve</code>)</p></div>
   <div><img src="flags/language/et.svg" width="96"><p>Estonian (<code>et</code>)</p></div>
   <div><img src="flags/language/eu.svg" width="96"><p>Basque (<code>eu</code>)</p></div>
   <div><img src="flags/language/fa.svg" width="96"><p>Persian (<code>fa</code>)</p></div>
