@@ -490,6 +490,24 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/am.svg" width="96"><p>Amharic (<code>am</code>)</p></div>
   <div><img src="flags/language/an.svg" width="96"><p>Aragonese (<code>an</code>)</p></div>
   <div><img src="flags/language/ar.svg" width="96"><p>Arabic (<code>ar</code>)</p></div>
+  <div><img src="flags/language/ar-ae.svg" width="96"><p>Arabic (United Arab Emirates) (<code>ar-ae</code>)</p></div>
+  <div><img src="flags/language/ar-bh.svg" width="96"><p>Arabic (Bahrain) (<code>ar-bh</code>)</p></div>
+  <div><img src="flags/language/ar-dz.svg" width="96"><p>Arabic (Algeria) (<code>ar-dz</code>)</p></div>
+  <div><img src="flags/language/ar-eg.svg" width="96"><p>Arabic (Egypt) (<code>ar-eg</code>)</p></div>
+  <div><img src="flags/language/ar-il.svg" width="96"><p>Arabic (Israel) (<code>ar-il</code>)</p></div>
+  <div><img src="flags/language/ar-iq.svg" width="96"><p>Arabic (Iraq) (<code>ar-iq</code>)</p></div>
+  <div><img src="flags/language/ar-jo.svg" width="96"><p>Arabic (Jordan) (<code>ar-jo</code>)</p></div>
+  <div><img src="flags/language/ar-kw.svg" width="96"><p>Arabic (Kuwait) (<code>ar-kw</code>)</p></div>
+  <div><img src="flags/language/ar-lb.svg" width="96"><p>Arabic (Lebanon) (<code>ar-lb</code>)</p></div>
+  <div><img src="flags/language/ar-ly.svg" width="96"><p>Arabic (Libya) (<code>ar-ly</code>)</p></div>
+  <div><img src="flags/language/ar-ma.svg" width="96"><p>Arabic (Morocco) (<code>ar-ma</code>)</p></div>
+  <div><img src="flags/language/ar-om.svg" width="96"><p>Arabic (Oman) (<code>ar-om</code>)</p></div>
+  <div><img src="flags/language/ar-ps.svg" width="96"><p>Arabic (Palestine) (<code>ar-ps</code>)</p></div>
+  <div><img src="flags/language/ar-qa.svg" width="96"><p>Arabic (Qatar) (<code>ar-qa</code>)</p></div>
+  <div><img src="flags/language/ar-sa.svg" width="96"><p>Arabic (Saudi Arabia) (<code>ar-sa</code>)</p></div>
+  <div><img src="flags/language/ar-sy.svg" width="96"><p>Arabic (Syria) (<code>ar-sy</code>)</p></div>
+  <div><img src="flags/language/ar-tn.svg" width="96"><p>Arabic (Tunisia) (<code>ar-tn</code>)</p></div>
+  <div><img src="flags/language/ar-ye.svg" width="96"><p>Arabic (Yemen) (<code>ar-ye</code>)</p></div>
   <div><img src="flags/language/as.svg" width="96"><p>Assamese (<code>as</code>)</p></div>
   <div><img src="flags/language/ast.svg" width="96"><p>Asturian (<code>ast</code>)</p></div>
   <div><img src="flags/language/av.svg" width="96"><p>Avaric (<code>av</code>)</p></div>
@@ -505,6 +523,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/bik.svg" width="96"><p>Bikol (<code>bik</code>)</p></div>
   <div><img src="flags/language/bm.svg" width="96"><p>Bambara (<code>bm</code>)</p></div>
   <div><img src="flags/language/bn.svg" width="96"><p>Bengali (<code>bn</code>)</p></div>
+  <div><img src="flags/language/bn-in.svg" width="96"><p>Bengali (India) (<code>bn-in</code>)</p></div>
   <div><img src="flags/language/bo.svg" width="96"><p>Tibetan (<code>bo</code>)</p></div>
   <div><img src="flags/language/br.svg" width="96"><p>Breton (<code>br</code>)</p></div>
   <div><img src="flags/language/bs.svg" width="96"><p>Bosnian (<code>bs</code>)</p></div>
@@ -714,13 +733,18 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/so.svg" width="96"><p>Somali (<code>so</code>)</p></div>
   <div><img src="flags/language/sq.svg" width="96"><p>Albanian (<code>sq</code>)</p></div>
   <div><img src="flags/language/sr.svg" width="96"><p>Serbian (<code>sr</code>)</p></div>
+  <div><img src="flags/language/sr-me.svg" width="96"><p>Serbian (Montenegro) (<code>sr-me</code>)</p></div>
   <div><img src="flags/language/ss.svg" width="96"><p>Swazi (<code>ss</code>)</p></div>
   <div><img src="flags/language/st.svg" width="96"><p>Southern Sotho (<code>st</code>)</p></div>
   <div><img src="flags/language/su.svg" width="96"><p>Sundanese (<code>su</code>)</p></div>
   <div><img src="flags/language/sv.svg" width="96"><p>Swedish (<code>sv</code>)</p></div>
   <div><img src="flags/language/sw.svg" width="96"><p>Swahili (<code>sw</code>)</p></div>
+  <div><img src="flags/language/sw-tz.svg" width="96"><p>Swahili (Tanzania) (<code>sw-tz</code>)</p></div>
   <div><img src="flags/language/szl.svg" width="96"><p>Silesian (<code>szl</code>)</p></div>
   <div><img src="flags/language/ta.svg" width="96"><p>Tamil (<code>ta</code>)</p></div>
+  <div><img src="flags/language/ta-lk.svg" width="96"><p>Tamil (Sri Lanka) (<code>ta-lk</code>)</p></div>
+  <div><img src="flags/language/ta-my.svg" width="96"><p>Tamil (Malaysia) (<code>ta-my</code>)</p></div>
+  <div><img src="flags/language/ta-sg.svg" width="96"><p>Tamil (Singapore) (<code>ta-sg</code>)</p></div>
   <div><img src="flags/language/te.svg" width="96"><p>Telugu (<code>te</code>)</p></div>
   <div><img src="flags/language/tet.svg" width="96"><p>Tetum (<code>tet</code>)</p></div>
   <div><img src="flags/language/tg.svg" width="96"><p>Tajik (<code>tg</code>)</p></div>
@@ -743,6 +767,7 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/ug.svg" width="96"><p>Uyghur (<code>ug</code>)</p></div>
   <div><img src="flags/language/uk.svg" width="96"><p>Ukrainian (<code>uk</code>)</p></div>
   <div><img src="flags/language/ur.svg" width="96"><p>Urdu (<code>ur</code>)</p></div>
+  <div><img src="flags/language/ur-in.svg" width="96"><p>Urdu (India) (<code>ur-in</code>)</p></div>
   <div><img src="flags/language/uz.svg" width="96"><p>Uzbek (<code>uz</code>)</p></div>
   <div><img src="flags/language/ve.svg" width="96"><p>Venda (<code>ve</code>)</p></div>
   <div><img src="flags/language/vec.svg" width="96"><p>Venetian (<code>vec</code>)</p></div>
@@ -757,9 +782,12 @@ https://hatscripts.github.io/circle-flags/flags/language/xx.svg
   <div><img src="flags/language/yo.svg" width="96"><p>Yoruba (<code>yo</code>)</p></div>
   <div><img src="flags/language/yua.svg" width="96"><p>Yucatec Maya (<code>yua</code>)</p></div>
   <div><img src="flags/language/yue.svg" width="96"><p>Cantonese (<code>yue</code>)</p></div>
+  <div><img src="flags/language/yue-cn.svg" width="96"><p>Cantonese (China) (<code>yue-cn</code>)</p></div>
   <div><img src="flags/language/zgh.svg" width="96"><p>Standard Moroccan Tamazight (<code>zgh</code>)</p></div>
   <div><img src="flags/language/zh.svg" width="96"><p>Chinese (<code>zh</code>)</p></div>
   <div><img src="flags/language/zh-hant.svg" width="96"><p>Chinese (Traditional) (<code>zh-hant</code>)</p></div>
+  <div><img src="flags/language/zh-hk.svg" width="96"><p>Chinese (Hong Kong) (<code>zh-hk</code>)</p></div>
+  <div><img src="flags/language/zh-sg.svg" width="96"><p>Chinese (Singapore) (<code>zh-sg</code>)</p></div>
   <div><img src="flags/language/zu.svg" width="96"><p>Zulu (<code>zu</code>)</p></div>
 </div>
 
